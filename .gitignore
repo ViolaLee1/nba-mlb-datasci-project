@@ -188,3 +188,8 @@ data/*.sq*
 data/*/*.sq*
 data/*.SQ*
 data/*/*.SQ*
+
+# Project data: API extracts and tidy outputs are committed so the notebook
+# runs top-to-bottom without needing the live APIs
+!data/00-raw/*.csv
+!data/02-processed/*.csv
