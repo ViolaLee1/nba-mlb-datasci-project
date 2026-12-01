@@ -32,9 +32,13 @@ Week 10, with your TA. Each person answers 1-3 questions drawn from our EDA subm
 - Raw MLB table: one row per GAME, 30 columns. Raw NBA log: one row per TEAM-GAME, 28 columns (keep SEASON_ID, TEAM_ABBREVIATION, GAME_ID, GAME_DATE, MATCHUP, WL, PTS, PLUS_MINUS).
 - Final combined schema (12 cols): league, season, game_id, game_date, game_number, team, opponent, win, score_for, score_against, score_diff, home_away.
 - Analysis unit: team-season (NOT team-game) - avoids pseudo-replication.
-- Roles: Kevin - RQ/hypothesis/EDA viz; Viola - background/data quality/analysis; Tanuj - background/cleaning; Ritu - EDA captions; Connor - data pipeline/timeline/AI table/assembly.
+- Roles: Kevin - RQ/hypothesis/EDA viz; Viola - background/data quality/analysis; Tanuj - background/cleaning; Ritu - Data wrangling/EDA/Graphs/Captions; Connor - data pipeline/timeline/AI table/assembly.
 - Repo: data/00-raw, data/02-processed, modules/ (team_season.py aggregation), results/ (saved figures), notebooks 00-03.
 - Every notebook ends with an AI/Outside Help table; external ideas/code must be attributed.
+
+## Building on Checkpoint #2 Feedback
+- Figure 6 context: 
+- Figure 3 analysis: This figure shows how each team's win % changed between the first 25% of the season and the rest. Both leagues are centered near 0, which is expected because league-wide win % always averages .500. However, the NBA has a higher spread (SD = 0.129) than the MLB (SD = 0.091), which reflects larger swings in win percentage, likely driven by the NBA's smaller early-season sample size (21 vs 41 MLB)- even though NBA teams maintain a stronger overall correlation.
 
 ## Study plan
 
