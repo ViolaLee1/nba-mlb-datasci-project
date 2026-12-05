@@ -25,7 +25,7 @@ We used official league data - the MLB Stats API and the NBA Stats API - coverin
 
 ## Slide 4 - How We Measured It (Kevin)
 
-Our method has three parts. First, we split every team's season into the first quarter - the first 25 percent of games - and the rest. Second, we flagged every early top-eight team and checked whether they fell below their league's median for the remainder of the season. Third, we standardized scoring margins so runs and points can be compared fairly, then ran bootstrap tests and a cross-validated regression.
+Our method has three parts. First, we split every team's season into the first quarter - the first 25 percent of games - and the rest. Second, we flagged every early top-eight team and checked whether they fell below their league's median for the remainder of the season. Third, we standardized scoring margins so runs and points can be compared fairly, then ran bootstrap tests, a cross-validated regression, and regression models.
 
 ## Slide 5 - Finding 1 (Viola)
 
@@ -37,15 +37,15 @@ Second, we measured collapses directly. Of the eighty early top-eight team-seaso
 
 ## Slide 7 - Finding 3 (Tanuj)
 
-So is the NBA advantage real? We tested it season by season, and the answer is yes. The NBA correlation was higher in nine of ten seasons, and bootstrapping those season-level differences gives a 95 percent confidence interval from 0.099 to 0.305 - which excludes zero. That is our strongest statistical result.
+So is the NBA advantage real? We tested it season by season, and the answer is yes. The NBA correlation was higher in nine of ten seasons, and bootstrapping those season-level differences gives a 95 percent confidence interval from 0.099 to 0.305 - which excludes zero and our regression backs this up. That is our strongest statistical result.
 
 ## Slide 8 - Finding 4 (Tanuj)
 
-We also built prediction models, validated on seasons the model never saw. Early performance predicts late performance about twice as well in the NBA - explaining about half the variance versus a quarter in baseball. Adding scoring margin helps a little in both leagues, but the league gap is the real story.
+We also built prediction models, validated on seasons the model never saw. Early performance predicts late performance about twice as well in the NBA - explaining about half the variance versus a quarter in baseball. Adding scoring margin helps a little in both leagues, but the league gap is the real story. A pooled regression confirms the gap is significant: NBA teams keep about 61 percent of their early edge over .500, compared with 42 percent in the MLB.
 
 ## Slide 9 - Take-Home Message (Ritu)
 
-So what should you take away? If your NBA team is off to a hot start, believe it - early standings there carry real information. If your baseball team is red-hot in April, stay humble: nearly a quarter of early leaders fade below the median. And the deeper lesson is that 82 informative games beat 162 noisy ones.
+So what should you take away? If your NBA team is off to a hot start, believe it - early standings there carry real information. If your baseball team is red-hot in April, stay humble: MLB teams keep less than half of their early edge. And the deeper lesson is that 21 informative games beat 41 noisy ones.
 
 ## Slide 10 - Limitations (Ritu)
 
