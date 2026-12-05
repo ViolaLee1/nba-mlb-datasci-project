@@ -25,7 +25,7 @@ We used official league data - the MLB Stats API and the NBA Stats API - coverin
 
 ## Slide 4 - How We Measured It (Kevin)
 
-Our method has three parts. First, we split every team's season into the first quarter - the first 25 percent of games - and the rest. Second, we flagged every early top-eight team and checked whether they fell below their league's median for the remainder of the season. Third, we standardized scoring margins so runs and points can be compared fairly, then ran bootstrap tests, a cross-validated regression, and regression models.
+Our method has three parts. First, we split every team's season into the first quarter - the first 25 percent of games - and the rest. Second, we flagged every early top-eight team and checked whether they fell below their league's median for the remainder of the season. Third, we standardized scoring margins so runs and points can be compared fairly, then ran bootstrap tests, a cross-validated regression, and a pooled regression model.
 
 ## Slide 5 - Finding 1 (Viola)
 
